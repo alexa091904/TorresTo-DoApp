@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional To-Do App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Decorative floral SVGs (pure CSS/SVG shapes, non-interactive) -->
+    <svg class="bg-decor bg-decor-left" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+            <radialGradient id="g1" cx="30%" cy="30%">
+                <stop offset="0%" stop-color="#fff59a" stop-opacity="1" />
+                <stop offset="100%" stop-color="#ff6b6b" stop-opacity="0.9" />
+            </radialGradient>
+            <radialGradient id="g2" cx="70%" cy="70%">
+                <stop offset="0%" stop-color="#8e7bff" stop-opacity="1" />
+                <stop offset="100%" stop-color="#ff6b6b" stop-opacity="0.85" />
+            </radialGradient>
+        </defs>
+        <g fill="none" stroke="none">
+            <circle cx="50" cy="60" r="36" fill="url(#g2)" />
+            <g fill="#fff" opacity="0.18">
+                <ellipse cx="50" cy="18" rx="16" ry="24" transform="rotate(-22 50 18)" />
+                <ellipse cx="86" cy="46" rx="18" ry="12" transform="rotate(8 86 46)" />
+                <ellipse cx="28" cy="88" rx="14" ry="22" transform="rotate(40 28 88)" />
+            </g>
+            <circle cx="130" cy="130" r="50" fill="url(#g1)" opacity="0.95" />
+        </g>
+    </svg>
+
+    <svg class="bg-decor bg-decor-right" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+            <radialGradient id="g3" cx="40%" cy="40%">
+                <stop offset="0%" stop-color="#ffd166" stop-opacity="1" />
+                <stop offset="100%" stop-color="#7c4dff" stop-opacity="0.9" />
+            </radialGradient>
+            <radialGradient id="g4" cx="60%" cy="60%">
+                <stop offset="0%" stop-color="#ff9aa2" stop-opacity="1" />
+                <stop offset="100%" stop-color="#ff6b6b" stop-opacity="0.88" />
+            </radialGradient>
+        </defs>
+        <g>
+            <circle cx="60" cy="60" r="48" fill="url(#g3)" />
+            <g fill="#fff" opacity="0.16">
+                <path d="M120 22c8 12 34 8 36 24s-22 28-36 32c-12-4-28-14-30-26 4-10 20-22 30-30z" />
+                <ellipse cx="170" cy="170" rx="40" ry="30" transform="rotate(-20 170 170)" />
+            </g>
+            <circle cx="180" cy="40" r="28" fill="url(#g4)" opacity="0.95" />
+        </g>
+    </svg>
+
+    <!-- floating pollen elements (decorative) -->
+    <div class="pollen p1" aria-hidden="true"></div>
+    <div class="pollen p2" aria-hidden="true"></div>
+    <div class="pollen p3" aria-hidden="true"></div>
+    <div class="pollen p4" aria-hidden="true"></div>
+    <div class="pollen p5" aria-hidden="true"></div>
+    <div class="pollen p6" aria-hidden="true"></div>
+
+    <div class="container">
+    <header>
+        <h1>My To‑Do List</h1>
+        <div style="font-size:12px;color:var(--muted);">Professional</div>
+    </header>
+
+    <div class="input-section">
+        <input type="text" id="taskInput" placeholder="Add a task and press Enter or click Add">
+        <button class="add-btn" id="addTaskBtn">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="empty-state" id="emptyState" style="display:none;">No tasks yet — add your first task ✨</div>
+
+    <div class="task-counter" id="taskCounter">0 Tasks | 0 Completed</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
